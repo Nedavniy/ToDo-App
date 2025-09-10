@@ -29,4 +29,4 @@ This project demonstrates basic DOM manipulation, event handling, and dynamic el
 
 1. Clone the repository:  
    ```bash
-   git clone https://github.com/your-username/todo-list.git
+   git clone https://github.com/Nedavniy/ToDo-App.git
